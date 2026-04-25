@@ -4,7 +4,7 @@ export const legalData = {
       rights: "Article 14 (Equality), Article 15(3) (Special Provisions).",
       history: "The struggle for suffrage led to the inclusion of strong equality clauses in 1950.",
       steps: ["1. Read Article 15(3).", "2. Report discrimination to authorities."],
-      link: "https://ncw.nic.in"
+      link: "https://www.ncw.gov.in/important-links/laws-related-to-women/"
     },
     reproductive: {
       title: "Reproductive Rights",
@@ -18,10 +18,10 @@ export const legalData = {
       rights: "Replaces IPC. Focuses on enhanced protection against crimes and faster justice.",
       history: "Implemented in 2024 to modernize the criminal justice framework.",
       steps: ["1. Register complaint at e-FIR portal.", "2. Follow the BNS complaint procedure."],
-      link: "https://mha.gov.in"
+      link: "https://www.mha.gov.in/sites/default/files/250883_english_01042024.pdf"
     },
     sexualOffences: {
-      title: "Sexual Offences",
+      title: " OffencesSexual",
       rights: "Section 74 (Assault with intent to outrage modesty). Victim has the right to anonymity.",
       history: "Post-2012 Nirbhaya case, laws were significantly tightened to ensure safer public spaces.",
       steps: ["1. Go to any police station (Zero FIR).", "2. Demand a female officer."],
@@ -32,7 +32,7 @@ export const legalData = {
       rights: "Protection under Section 498A (Cruelty) and the Domestic Violence Act (2005).",
       history: "The 2005 Act was a milestone in recognizing psychological and economic abuse.",
       steps: ["1. Collect evidence of cruelty.", "2. Approach a Protection Officer."],
-      link: "https://ncw.nic.in"
+      link: "https://www.tila.in/static/docs/60-OFFENCES-RELATING-TO-MARRIAGE.pdf"
     },
     cyber: {
       title: "Cyber Crimes",
